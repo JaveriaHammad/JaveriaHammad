@@ -53,6 +53,8 @@ An interactive and responsive image gallery featuring category filtering, lightb
 
 [🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
 
+---
+
 ### 🧮 Nova — Smart Calculator
 
 A modern calculator featuring arithmetic operations, percentage calculations, keyboard support, dark mode, and responsive design.
@@ -60,6 +62,8 @@ A modern calculator featuring arithmetic operations, percentage calculations, ke
 **Technologies:** HTML5 • CSS3 • JavaScript
 
 [🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
+
+---
 
 ### 💜 Personal Developer Portfolio
 
@@ -127,15 +131,19 @@ Learning experience focused on Generative AI and Prompt Engineering.
 
 ---
 
-## 📊 GitHub Statistics
+## ✨ Development Highlights
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JaveriaHammad&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
+| 💻 Projects | 🏆 Certifications | 🌱 Learning |
+|:---:|:---:|:---:|
+| Building interactive web experiences | Exploring AI & Cybersecurity | Improving Java & Python |
+| Creating responsive interfaces | Learning Prompt Engineering | Practicing problem-solving |
+| Developing practical applications | Expanding technical knowledge | Growing as a developer |
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaveriaHammad&layout=compact&theme=midnight-purple&hide_border=true" />
+### 💜 Turning Knowledge into Practice
 
-<img src="https://streak-stats.demolab.com?user=JaveriaHammad&theme=midnight-purple&hide_border=true" />
+*Every project is a new opportunity to learn, create, and improve.*
 
 </div>
 
