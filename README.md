@@ -1,43 +1,44 @@
+&#x20;\<div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:241035,50:7543A6,100:E5A0D4&height=200&section=header&text=Javeria%20Hammad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Developer&descAlignY=60&descSize=17" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:241035,50:7543A6,100\:E5A0D4&height=200&section=header&text=Javeria%20Hammad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20Developer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:241035,50:7543A6,100\:E5A0D4\&height=200\&section=header\&text=Javeria%20Hammad\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20Developer\&descAlignY=60\&descSize=16)" width="100%" />
 
 # Hello, World! 👋
 
-### 💜 Building Ideas Into Digital Experiences
+### 💜 Learning • Building • Growing
 
-*Curious mind • Creative problem solver • Future Software Engineer*
+*Turning creative ideas into meaningful digital experiences.*
 
-</div>
+\</div>
 
 ---
 
 ## 🌸 About Me
 
-I'm **Javeria Hammad**, a Software Engineering student at Jinnah University for Women, passionate about programming, technology, and creating meaningful digital experiences.
+Hi! I'm **Javeria Hammad**, a Software Engineering student at **Jinnah University for Women**, passionate about programming, technology, and software development.
 
 - 🎓 Software Engineering Student
 - 💻 Exploring Web and Application Development
-- 🌱 Learning new technologies and strengthening programming skills
-- 🧠 Interested in problem-solving, AI, and cybersecurity
+- 🌱 Continuously learning new technologies
+- 🧠 Interested in Artificial Intelligence, Cybersecurity, and Problem-Solving
 - 🚀 Building projects and gaining practical development experience
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
-<div align="center">
+\<div align="center">
 
 ### Programming & Web Development
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=java,python,html,css,js&theme=dark](https://skillicons.dev/icons?i=java,python,html,css,js\&theme=dark)" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,idea\&theme=dark)" />
 
-</div>
+\</div>
+
+**Currently focusing on:** Java, Python, Front-End Development, Data Structures, and Software Development.
 
 ---
 
@@ -45,92 +46,131 @@ I'm **Javeria Hammad**, a Software Engineering student at Jinnah University for 
 
 ### 🌿 Visual Moments — Image Gallery
 
-A responsive and interactive gallery with category filtering, lightbox viewing, and image navigation.
+An interactive and responsive image gallery featuring category filtering, lightbox viewing, image navigation, and a modern user interface.
 
-**Tech:** HTML5 • CSS3 • JavaScript
+**Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 Explore Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
+[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
+
+---
 
 ### 🧮 Nova — Smart Calculator
 
-A modern calculator featuring arithmetic operations, percentage calculations, keyboard support, and dark mode.
+A modern calculator featuring arithmetic operations, percentage calculations, keyboard support, dark mode, and responsive design.
 
-**Tech:** HTML5 • CSS3 • JavaScript
+**Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 Explore Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
+[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
+
+---
 
 ### 💜 Personal Developer Portfolio
 
-A personal website presenting my skills, projects, certifications, and developer journey.
+A personal portfolio website showcasing my introduction, technical skills, projects, and certifications.
 
-**Tech:** HTML5 • CSS3 • JavaScript
+**Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 Explore Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)  
+[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)
+
 [🌐 Visit Live Portfolio](https://javeriahammad.github.io/CodeAlpha_Portfolio/)
 
 ---
 
 ## 🏆 Certifications & Achievements
-## 🏆 My Certifications
 
-<div align="center">
+### 💜 Cisco Networking Academy
 
-<img src="certificates/core-generative-ai.png" width="300">
-<img src="certificates/modern-ai.png" width="300">
+\<div align="center">
 
-<img src="certificates/prompt-engineering.png" width="300">
-<img src="certificates/resume-with-ai.png" width="300">
+**Core Generative AI Skills**
 
-<img src="certificates/ai-power-user.png" width="300">
-<img src="certificates/cybersecurity.png" width="300">
+\<img src="./certificates/core-generative-ai.jpeg" width="420" />
 
-<img src="certificates/digital-safety.png" width="300">
-<img src="certificates/founderz-ai-skills.png" width="300">
+**Introduction to Modern AI**
 
-</div>
+\<img src="./certificates/Modern%20AI.jpeg" width="420" />
 
-## 📊 GitHub Statistics
+**Prompt Like an Engineer**
 
-<div align="center">
+\<img src="./certificates/Prompt%20Engineering.jpeg" width="420" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JaveriaHammad&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
+**Build Your Resume with AI**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaveriaHammad&layout=compact&theme=midnight-purple&hide_border=true" />
+\<img src="./certificates/resume-with-ai.jpeg" width="420" />
 
-<img src="https://streak-stats.demolab.com?user=JaveriaHammad&theme=midnight-purple&hide_border=true" />
+**AI Power User Launchpad**
 
-</div>
+\<img src="./certificates/AI%20Power%20User.jpeg" width="420" />
+
+**Introduction to Cybersecurity**
+
+\<img src="./certificates/Cybersecurity.jpeg" width="420" />
+
+**Digital Safety and Security Awareness**
+
+\<img src="./certificates/Digital%20Safety.jpeg" width="420" />
+
+**Additional Certificate**
+
+\<img src="./certificates/Tequest%20Certificate.jpeg" width="420" />
+
+\</div>
+
+### 🌷 Founderz × Microsoft
+
+**AI Skills 4 Women – Luxembourg**
+
+Learning experience focused on Generative AI and Prompt Engineering.
+
+\<div align="center">
+
+\<img src="./certificates/Founderz%20Certificate.jpeg" width="480" />
+
+\</div>
 
 ---
 
-## 🌷 Current Learning Journey
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=JaveriaHammad&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=JaveriaHammad\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github)" />
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JaveriaHammad&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JaveriaHammad\&layout=compact\&theme=midnight-purple\&hide_border=true)" />
+
+\<img src="[https://streak-stats.demolab.com?user=JaveriaHammad&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=JaveriaHammad\&theme=midnight-purple\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌱 My Learning Journey
 
 - Strengthening Java and Python programming
-- Improving front-end development skills
+- Improving Front-End Development skills
 - Practicing Data Structures and Algorithms
-- Exploring AI and cybersecurity
+- Exploring Artificial Intelligence
+- Learning Cybersecurity fundamentals
 - Developing practical software projects
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/syeda-javeria-hammad-8624823b2">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-9B59B6?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="[https://www.linkedin.com/in/syeda-javeria-hammad-8624823b2](https://www.linkedin.com/in/syeda-javeria-hammad-8624823b2)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-9B59B6?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-9B59B6?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-<a href="https://github.com/JaveriaHammad">
-<img src="https://img.shields.io/badge/GitHub-Follow-7543A6?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<a href="[https://github.com/JaveriaHammad](https://github.com/JaveriaHammad)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-7543A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-7543A6?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
 ### 💜 Thanks for visiting my profile!
 
-*Keep learning. Keep building. Keep growing.*
+*Keep learning. Keep creating. Keep growing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E5A0D4,50:7543A6,100:241035&height=110&section=footer" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:E5A0D4,50:7543A6,100:241035&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:E5A0D4,50:7543A6,100:241035\&height=110\&section=footer)" width="100%" />
 
-</div>
+\</div>
