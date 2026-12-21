@@ -71,26 +71,23 @@ A personal website presenting my skills, projects, certifications, and developer
 ---
 
 ## 🏆 Certifications & Achievements
+## 🏆 My Certifications
 
-### Cisco Networking Academy
+<div align="center">
 
-| Certification | Organization |
-|---|---|
-| Core Generative AI Skills | Cisco Networking Academy |
-| Introduction to Modern AI | Cisco Networking Academy |
-| Prompt Like an Engineer | Cisco Networking Academy |
-| Build Your Resume with AI | Cisco Networking Academy |
-| AI Power User Launchpad | Cisco Networking Academy |
-| Introduction to Cybersecurity | Cisco Networking Academy |
-| Digital Safety and Security Awareness | Cisco Networking Academy |
+<img src="certificates/core-generative-ai.png" width="300">
+<img src="certificates/modern-ai.png" width="300">
 
-### Microsoft × Founderz
+<img src="certificates/prompt-engineering.png" width="300">
+<img src="certificates/resume-with-ai.png" width="300">
 
-**AI Skills 4 Women – Luxembourg**
+<img src="certificates/ai-power-user.png" width="300">
+<img src="certificates/cybersecurity.png" width="300">
 
-Exploring Generative AI, Prompt Engineering, and practical applications of artificial intelligence.
+<img src="certificates/digital-safety.png" width="300">
+<img src="certificates/founderz-ai-skills.png" width="300">
 
----
+</div>
 
 ## 📊 GitHub Statistics
 
