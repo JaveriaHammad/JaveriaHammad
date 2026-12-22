@@ -46,22 +46,32 @@ Hi! I'm **Javeria Hammad**, a Software Engineering student at **Jinnah Universit
 
 ### 🔐 SecureVault Notes — Secure Notes Application
 
-A privacy-focused, cross-platform mobile application developed with Flutter. It allows users to create, manage, organize, and securely store personal notes using encrypted local storage.
+A cross-platform Flutter application designed to create, organize, search, and manage private notes with AES-256 encrypted local storage.
 
 **Key Features:**
 - Create, view, edit, and delete notes.
-- Secure local database with AES-256 encryption.
+- AES-256 encrypted local storage.
 - Organize notes using categories and colours.
-- Pin important notes for quick access.
+- Pin important notes.
 - Live search and category filtering.
-- Swipe-to-delete functionality with Undo option.
-- Responsive grid layout for phones and tablets.
-- Light and dark themes.
-- Fully offline functionality.
+- Swipe-to-delete with Undo functionality.
+- Responsive layout for mobile phones and tablets.
+- Light and Dark themes.
+- Offline access.
 
-**Technologies:** Flutter • Dart • Hive • AES-256 Encryption • flutter_secure_storage
+**Technologies:** Flutter • Dart • Hive • Hive AES Cipher • flutter_secure_storage • Android Keystore
 
-🔗 [View GitHub Repository](https://github.com/JaveriaHammad/securevault-notes)
+**Android Application:**
+
+- Version: v1.0.0
+- Platform: Android
+- APK Size: Approximately 47.7 MB
+
+🔗 **[GitHub Repository](https://github.com/JaveriaHammad/securevault-notes)**
+
+📱 **[Download Original Android APK](https://github.com/JaveriaHammad/securevault-notes/releases/latest/download/app-release.apk)**
+
+📦 [View All GitHub Releases](https://github.com/JaveriaHammad/securevault-notes/releases)
 
 ---
 
@@ -70,62 +80,93 @@ A privacy-focused, cross-platform mobile application developed with Flutter. It 
 A Java-based desktop Hospital Management System developed using Java Swing to simplify hospital administration and organize essential medical records through a user-friendly graphical interface.
 
 **Key Features:**
-- Patient Management — Register, search, and manage patient records.
-- Doctor Management — Maintain doctor profiles and specializations.
-- Appointment Management — Schedule and manage patient appointments.
-- Billing Management — Maintain and review billing records.
-- Automatic ID generation for records.
-- File handling for persistent data storage.
-- Organized graphical user interface.
+- Patient Management
+- Doctor Management
+- Appointment Scheduling
+- Billing Management
+- Automatic ID Generation
+- File Handling for Persistent Data Storage
+- User-Friendly Graphical Interface
 
-**Technologies:** Java • Java Swing • Object-Oriented Programming • File Handling
+**Technologies:** Java • Java Swing • Object-Oriented Programming • File Handling • IntelliJ IDEA • OpenJDK
 
-**Application Availability:**
+**Windows Application (EXE):**
 
-A ready-to-run Windows executable (EXE) is also available.
+A ready-to-run Windows executable is available separately in a ZIP package.
 
-1. Open the GitHub repository.
-2. Open `Medi Care Hub.txt` to access the download link.
-3. Download the application ZIP package.
-4. Extract the ZIP file.
-5. Open the extracted `MediCareHub` folder.
-6. Double-click `MediCareHub.exe` to launch the application.
+**How to Run:**
+1. Download the application ZIP package.
+2. Extract the downloaded ZIP file.
+3. Open the extracted `MediCareHub` folder.
+4. Double-click `MediCareHub.exe` to launch the application.
 
-*Keep the extracted application folder and its supporting files together while running the EXE.*
+*Keep all supporting files together inside the extracted application folder.*
 
-🔗 [View GitHub Repository & Source Code](https://github.com/JaveriaHammad/MediCareHub)
+🔗 **[GitHub Repository & Source Code](https://github.com/JaveriaHammad/MediCareHub)**
+
+💻 **[Download Original Windows EXE ZIP](https://drive.google.com/file/d/1nhpbkh3WWhRg-clKignVUebp233edJIP/view?usp=sharing)**
 
 ---
 
 ### 🌿 Visual Moments — Image Gallery
 
-An interactive and responsive image gallery featuring category filtering, lightbox viewing, image navigation, and a modern user interface.
+A modern, responsive, and interactive image gallery developed as part of the CodeAlpha Front-End Development Internship.
+
+**Key Features:**
+- Multiple image categories: Nature, Travel, and Architecture.
+- Interactive category filters.
+- Lightbox view for enlarged images.
+- Previous and Next image navigation.
+- Keyboard navigation using arrow keys.
+- Escape key to close the lightbox.
+- Responsive layout for desktop, tablet, and mobile.
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
+🔗 **[GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)**
+
+🌐 **[Visit Live Website](https://javeriahammad.github.io/CodeAlpha_ImageGallery/)**
 
 ---
 
 ### 🧮 Nova — Smart Calculator
 
-A modern calculator featuring arithmetic operations, percentage calculations, keyboard support, dark mode, and responsive design.
+A modern, responsive, and interactive calculator developed as part of the CodeAlpha Front-End Development Internship.
+
+**Key Features:**
+- Basic Arithmetic Operations
+- Percentage Calculations
+- Decimal Number Support
+- Clear (AC) and Delete (DEL) Functions
+- Keyboard Input Support
+- Dark Mode
+- Responsive Design
+- Error Handling for Invalid Calculations
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
+🔗 **[GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)**
+
+🌐 **[Visit Live Website](https://javeriahammad.github.io/CodeAlpha_Calculator/)**
 
 ---
 
 ### 💜 Personal Developer Portfolio
 
-A personal portfolio website showcasing my introduction, technical skills, projects, and certifications.
+A personal portfolio website showcasing my introduction, technical skills, projects, and certifications through a modern and responsive design.
+
+**Key Features:**
+- Personal Introduction
+- Technical Skills
+- Featured Projects
+- Certifications
+- Responsive User Interface
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)
+🔗 **[GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)**
 
-🌐 [Visit Live Portfolio](https://javeriahammad.github.io/CodeAlpha_Portfolio/)
+🌐 **[Visit Live Portfolio](https://javeriahammad.github.io/CodeAlpha_Portfolio/)**
 
 ---
 
