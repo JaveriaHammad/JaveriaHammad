@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241035,50:7543A6,100:E5A0D4&height=200&section=header&text=Javeria%20Hammad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20Developer&descAlignY=60&descSize=16" width="100%" />
 
@@ -31,7 +30,7 @@ Hi! I'm **Javeria Hammad**, a Software Engineering student at **Jinnah Universit
 
 ### Programming & Web Development
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,dart,flutter&theme=dark" />
 
 ### Tools & Platforms
 
@@ -39,11 +38,64 @@ Hi! I'm **Javeria Hammad**, a Software Engineering student at **Jinnah Universit
 
 </div>
 
-**Currently focusing on:** Java, Python, Front-End Development, Data Structures, and Software Development.
+**Currently focusing on:** Java, Python, Flutter, Front-End Development, Data Structures, and Software Development.
 
 ---
 
 ## ✨ Featured Projects
+
+### 🔐 SecureVault Notes — Secure Notes Application
+
+A privacy-focused, cross-platform mobile application developed with Flutter. It allows users to create, manage, organize, and securely store personal notes using encrypted local storage.
+
+**Key Features:**
+- Create, view, edit, and delete notes.
+- Secure local database with AES-256 encryption.
+- Organize notes using categories and colours.
+- Pin important notes for quick access.
+- Live search and category filtering.
+- Swipe-to-delete functionality with Undo option.
+- Responsive grid layout for phones and tablets.
+- Light and dark themes.
+- Fully offline functionality.
+
+**Technologies:** Flutter • Dart • Hive • AES-256 Encryption • flutter_secure_storage
+
+🔗 [View GitHub Repository](https://github.com/JaveriaHammad/securevault-notes)
+
+---
+
+### 🏥 MediCare Hub — Hospital Management System
+
+A Java-based desktop Hospital Management System developed using Java Swing to simplify hospital administration and organize essential medical records through a user-friendly graphical interface.
+
+**Key Features:**
+- Patient Management — Register, search, and manage patient records.
+- Doctor Management — Maintain doctor profiles and specializations.
+- Appointment Management — Schedule and manage patient appointments.
+- Billing Management — Maintain and review billing records.
+- Automatic ID generation for records.
+- File handling for persistent data storage.
+- Organized graphical user interface.
+
+**Technologies:** Java • Java Swing • Object-Oriented Programming • File Handling
+
+**Application Availability:**
+
+A ready-to-run Windows executable (EXE) is also available.
+
+1. Open the GitHub repository.
+2. Open `Medi Care Hub.txt` to access the download link.
+3. Download the application ZIP package.
+4. Extract the ZIP file.
+5. Open the extracted `MediCareHub` folder.
+6. Double-click `MediCareHub.exe` to launch the application.
+
+*Keep the extracted application folder and its supporting files together while running the EXE.*
+
+🔗 [View GitHub Repository & Source Code](https://github.com/JaveriaHammad/MediCareHub)
+
+---
 
 ### 🌿 Visual Moments — Image Gallery
 
@@ -51,7 +103,7 @@ An interactive and responsive image gallery featuring category filtering, lightb
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
+🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_ImageGallery)
 
 ---
 
@@ -61,7 +113,7 @@ A modern calculator featuring arithmetic operations, percentage calculations, ke
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
+🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Calculator)
 
 ---
 
@@ -71,9 +123,9 @@ A personal portfolio website showcasing my introduction, technical skills, proje
 
 **Technologies:** HTML5 • CSS3 • JavaScript
 
-[🔗 View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)
+🔗 [View GitHub Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio)
 
-[🌐 Visit Live Portfolio](https://javeriahammad.github.io/CodeAlpha_Portfolio/)
+🌐 [Visit Live Portfolio](https://javeriahammad.github.io/CodeAlpha_Portfolio/)
 
 ---
 
@@ -137,9 +189,9 @@ Learning experience focused on Generative AI and Prompt Engineering.
 
 | 💻 Projects | 🏆 Certifications | 🌱 Learning |
 |:---:|:---:|:---:|
-| Building interactive web experiences | Exploring AI & Cybersecurity | Improving Java & Python |
+| Building interactive applications | Exploring AI & Cybersecurity | Improving Java & Python |
 | Creating responsive interfaces | Learning Prompt Engineering | Practicing problem-solving |
-| Developing practical applications | Expanding technical knowledge | Growing as a developer |
+| Developing mobile and desktop apps | Expanding technical knowledge | Growing as a developer |
 
 ### 💜 Turning Knowledge into Practice
 
@@ -153,6 +205,7 @@ Learning experience focused on Generative AI and Prompt Engineering.
 
 - Strengthening Java and Python programming
 - Improving Front-End Development skills
+- Exploring Flutter and Mobile App Development
 - Practicing Data Structures and Algorithms
 - Exploring Artificial Intelligence
 - Learning Cybersecurity fundamentals
