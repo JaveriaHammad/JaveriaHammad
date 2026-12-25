@@ -42,16 +42,6 @@ Hi! I'm **Javeria Hammad**, a Software Engineering student at **Jinnah Universit
 
 ## ✨ Featured Projects
 
-### 🔐 SecureVault Notes
-
-Encrypted Flutter notes application with offline storage, CRUD operations, search, categories and light/dark mode.
-
-**Tech:** Flutter • Dart • Hive • Secure Storage
-
-[📁 Repository](https://github.com/JaveriaHammad/securevault-notes) | [📲 Download APK](https://github.com/JaveriaHammad/securevault-notes/releases/latest/download/app-release.apk)
-
----
-
 ### 🏥 MediCare Hub
 
 Java Swing-based hospital management system for managing patients, doctors, appointments and billing.
@@ -89,16 +79,6 @@ Personal portfolio showcasing my skills, projects and development journey.
 **Tech:** HTML • CSS • JavaScript
 
 [📁 Repository](https://github.com/JaveriaHammad/CodeAlpha_Portfolio) | [🌐 Live Demo](https://javeriahammad.github.io/CodeAlpha_Portfolio/)
-
----
-
-### 🍽️ RecipeHub
-
-Flutter recipe discovery app featuring live recipe data, search, meal filters, favorites, infinite scrolling and offline caching.
-
-**Tech:** Flutter • Dart • Provider • Dio • Hive • REST API
-
-[📁 Repository](https://github.com/JaveriaHammad/RecipeHub) | [📲 Download APK](https://github.com/JaveriaHammad/RecipeHub/actions/runs/51667821060)
 
 ---
 
